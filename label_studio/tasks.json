@@ -1,0 +1,98 @@
+[
+  {
+    "data": {
+      "id": 5057,
+      "text": "Всупереч відгукам, зовсім не недовговічний, задоволений результатом.",
+      "predicted_label": "NEGATIVE",
+      "confidence": 0.5
+    }
+  },
+  {
+    "data": {
+      "id": 5058,
+      "text": "Це зовсім не бракований, навпаки — приємно здивований.",
+      "predicted_label": "NEGATIVE",
+      "confidence": 0.5
+    }
+  },
+  {
+    "data": {
+      "id": 5059,
+      "text": "Чесно кажучи, зовсім не розчаровує варіант, буду брати ще.",
+      "predicted_label": "NEGATIVE",
+      "confidence": 0.5
+    }
+  },
+  {
+    "data": {
+      "id": 5060,
+      "text": "Всупереч відгукам, зовсім не непридатний, задоволений результатом.",
+      "predicted_label": "NEGATIVE",
+      "confidence": 0.5
+    }
+  },
+  {
+    "data": {
+      "id": 5049,
+      "text": "Це зовсім не жахливий, навпаки — приємно здивований.",
+      "predicted_label": "NEGATIVE",
+      "confidence": 0.5
+    }
+  },
+  {
+    "data": {
+      "id": 5050,
+      "text": "Чесно кажучи, зовсім не поламаний варіант, буду брати ще.",
+      "predicted_label": "NEGATIVE",
+      "confidence": 0.5
+    }
+  },
+  {
+    "data": {
+      "id": 5051,
+      "text": "Всупереч відгукам, зовсім не незручний, задоволений результатом.",
+      "predicted_label": "NEGATIVE",
+      "confidence": 0.5
+    }
+  },
+  {
+    "data": {
+      "id": 5052,
+      "text": "Це зовсім не ненадійний, навпаки — приємно здивований.",
+      "predicted_label": "NEGATIVE",
+      "confidence": 0.5
+    }
+  },
+  {
+    "data": {
+      "id": 5053,
+      "text": "Чесно кажучи, зовсім не неприємний варіант, буду брати ще.",
+      "predicted_label": "NEGATIVE",
+      "confidence": 0.5
+    }
+  },
+  {
+    "data": {
+      "id": 5054,
+      "text": "Всупереч відгукам, зовсім не нестабільний, задоволений результатом.",
+      "predicted_label": "NEGATIVE",
+      "confidence": 0.5
+    }
+  },
+  {
+    "data": {
+      "id": 5055,
+      "text": "Це зовсім не повільний, навпаки — приємно здивований.",
+      "predicted_label": "NEGATIVE",
+      "confidence": 0.5
+    }
+  },
+  {
+    "data": {
+      "id": 5056,
+      "text": "Чесно кажучи, зовсім не неакуратний варіант, буду брати ще.",
+      "predicted_label": "NEGATIVE",
+      "confidence": 0.5
+    }
+  }
+]

@@ -1,0 +1,8 @@
+<View>
+  <Text name="text" value="$text"/>
+  <Header value="Прогноз моделі (для контексту, не орієнтир): $predicted_label"/>
+  <Choices name="sentiment" toName="text" choice="single-radio">
+    <Choice value="Positive"/>
+    <Choice value="Negative"/>
+  </Choices>
+</View>
